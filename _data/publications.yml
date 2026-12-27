@@ -1,0 +1,82 @@
+# Publications shown on the home page (newest year first).
+# Fields: title, authors, venue, year, topic, featured (true = also in 'featured'),
+# and any of paper_url, arxiv_url, code_url, slides_url, video_url, project_url.
+# Keep the quotes. Write your own name as the highlighted span used below.
+
+- title: "ByteSized32Refactored: Towards an Extensible Interactive Text Games Corpus for LLM World Modeling and Evaluation"
+  authors: '<span style="color:darkblue"><b>Haonan Wang</b></span>, Junfeng Sun, Xingdi Yuan, Ruoyao Wang, Ziang Xiao.'
+  venue: "The 5th Wordplay Workshop at EMNLP 2025"
+  year: 2025
+  topic: "Large Language Model Technologies"
+  featured: true
+  paper_url: "https://arxiv.org/abs/2509.23979"
+  code_url: "https://github.com/isle-dev/BYTESIZED32-Refactored/"
+  slides_url: "https://docs.google.com/presentation/d/1fkBqKv6eUosixZW7ZpW51AjUzKbA_JZajmzdo4BR7Zc/edit"
+  video_url: "assets/paper/bytesized32Refactored.mp4"
+
+- title: "From Noise to Nuance: Enriching Subjective Data Annotation through Qualitative Analysis"
+  authors: 'Ruyuan Wan, <span style="color:darkblue"><b>Haonan Wang</b></span>, Ting-Hao Kenneth Huang, Jie Gao.'
+  venue: "The 4th HCI + NLP Workshop at EMNLP 2025"
+  year: 2025
+  topic: "Large Language Model Technologies"
+  featured: true
+  paper_url: "https://aclanthology.org/2025.hcinlp-1.20/"
+
+- title: "PerspectiveCoder-LM: An LLM-based Multi-agent System for Large-scale Corpus Inductive Text Coding Analysis"
+  authors: '<span style="color:darkblue"><b>Haonan Wang</b></span>, Junfeng Sun.'
+  venue: "GitHub"
+  year: 2025
+  topic: "Large Language Model Technologies"
+  featured: true
+  project_url: "https://github.com/haonanwang628/PerspectiveCoder-LLM"
+
+- title: "Unsupervised feature selection algorithm based on L2,p-norm feature reconstruction"
+  authors: 'Wei Liu, Qian Ning, Guangwei Liu, <span style="color:darkblue"><b>Haonan Wang</b></span>, Yixin Zhu, Miao Zhong.'
+  venue: "PLOS ONE"
+  year: 2025
+  topic: "Machine Learning"
+  featured: false
+  paper_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0318431"
+  code_url: "https://github.com/haonanwang628/UnsupervisedFSA"
+
+- title: "Design and Optimization of Reinforcement Learning-Based Agents in Text-Based Games"
+  authors: '<span style="color:darkblue"><b>Haonan Wang</b></span>, Mingjia Zhao, Junfeng Sun, Wei Liu.'
+  venue: "International Journal of Computer Science and Information Technology"
+  year: 2025
+  topic: "Machine Learning"
+  featured: false
+  paper_url: "https://doi.org/10.62051/ijcsit.v5n2.02"
+  arxiv_url: "https://arxiv.org/abs/2509.03479"
+
+- title: "Research on the Integration of Embodied Intelligence and Reinforcement Learning in Textual Domains"
+  authors: '<span style="color:darkblue"><b>Haonan Wang</b></span>, Junfeng Sun, Mingjia Zhao, Wei Liu.'
+  venue: "Journal of Computer Science and Artificial Intelligence"
+  year: 2025
+  topic: "Machine Learning"
+  featured: false
+  paper_url: "https://doi.org/10.54097/phnc5w05"
+  arxiv_url: "https://arxiv.org/abs/2510.01076"
+
+- title: "IM3HRL: Model-assisted Intrinsically Motivated Modular Hierarchical Reinforcement Learning"
+  authors: 'Wei Liu, Jiaxiang Wang, Guangwei Liu, <span style="color:darkblue"><b>Haonan Wang</b></span>.'
+  venue: "Research Square (preprint)"
+  year: 2024
+  topic: "Machine Learning"
+  featured: false
+  paper_url: "https://www.researchsquare.com/article/rs-4299675/v1"
+
+- title: "Research on geometric figure classification algorithm based on Deep Learning"
+  authors: 'Ruiyang Wang, <span style="color:darkblue"><b>Haonan Wang</b></span>, Junfeng Sun, Mingjia Zhao, Meng Liu.'
+  venue: "Scientific Journal of Intelligent Systems Research"
+  year: 2022
+  topic: "Machine Learning"
+  featured: false
+  paper_url: "https://arxiv.org/abs/2404.16561"
+
+- title: "Research status and future prospects of machine learning algorithm in big data analysis"
+  authors: '<span style="color:darkblue"><b>Haonan Wang</b></span>.'
+  venue: "Journal of Network Computing and Applications"
+  year: 2021
+  topic: "Machine Learning"
+  featured: false
+  paper_url: "https://www.clausiuspress.com/article/1212.html"
