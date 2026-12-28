@@ -10,7 +10,7 @@
   border-radius: 6px;
   line-height: 1.7;
 ">
-
+- **[Dec. 2026]** 🎉 I will attend NeurIPS@2026 at Atlanta, USA.
 - **[Sep. 2026]** 🎉 I joined Auburn University as a first-year Ph.D. student.
 
 </div>
