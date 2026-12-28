@@ -1,7 +1,8 @@
 # 🤔 Research Interests
+My research broadly focuses on **Legal LLM reasoning, evaluation, and adaptive AI agents**, with two closely connected research directions:
 
-My current research broadly focuses on **LLM agent reasoning and Legal AI**, centered on two closely connected directions:
+- **LLM Reasoning and Multi-Agent Learning:** Investigating how collaboration, interaction, feedback, and adaptive learning mechanisms influence the reasoning capabilities, reliability, and failure modes of LLM-based agents.
 
-- **Legal AI Agent Reasoning:** Studying complex long-context documents for legal reasoning in LLM-based systems and Retrieval-Augmented Generation (RAG), with particular interest in evidence grounding, multi-perspective reasoning, and collaborative decision-making.
+- **Legal AI and Knowledge Adaptation:** Exploring long-context understanding, knowledge distillation, and continual learning in complex legal environments, with particular emphasis on preserving legally significant information, reasoning over regulatory documents, and adapting to evolving legal knowledge.
 
-- **LLM Agent Reasoning and Multi-agent Learning:** Studying how collaboration structures, interaction protocols, feedback, and agent heterogeneity shape reasoning performance, reliability, and failure modes in multi-agent systems.
+My overarching research goal is to develop reliable, interpretable, and adaptive AI systems for complex, knowledge-intensive real-world applications.
